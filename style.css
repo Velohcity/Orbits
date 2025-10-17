@@ -1,0 +1,137 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:radial-gradient(circle at center,#00111a 0%,#000 100%);
+}
+.space{
+  position:relative;
+  width:75vmin;   /* slightly larger container for wide orbits */
+  height:75vmin;
+}
+.earth{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:20vmin;
+  height:20vmin;
+  background:rgb(245,245,5);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  box-shadow:0 0 40px rgba(255,248,58,.7);
+}
+
+@keyframes orbit{
+  from{transform:translate(-50%,-50%) rotate(0deg);}
+  to{transform:translate(-50%,-50%) rotate(360deg);}
+}
+
+/* ---------- INNER PLANETS ---------- */
+.orbit{
+  position:absolute;
+  top:50%;left:50%;
+  width:32vmin;height:32vmin;
+  border:2px dashed rgba(255,255,255,.2);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  animation:orbit 6s linear infinite;
+}
+.moon{
+  position:absolute;top:0;left:50%;
+  width:5vmin;height:5vmin;
+  background:#b0b0b0;border-radius:50%;
+  transform:translate(-50%);
+  box-shadow:0 0 20px rgba(176,176,176,.6);
+}
+
+.orbit2{
+  position:absolute;
+  top:50%;left:50%;
+  width:42vmin;height:42vmin;
+  border:2px dashed rgba(255,255,255,.2);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  animation:orbit 9s linear infinite reverse;
+}
+.mars{
+  position:absolute;top:0;left:50%;
+  width:5.5vmin;height:5.5vmin;
+  background:#ff7a50;border-radius:50%;
+  transform:translate(-50%);
+  box-shadow:0 0 25px rgba(255,90,40,.6);
+}
+
+.orbit1{
+  position:absolute;
+  top:50%;left:50%;
+  width:52vmin;height:52vmin;
+  border:2px dashed rgba(255,255,255,.2);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  animation:orbit 12s linear infinite;
+}
+.uranus{
+  position:absolute;top:0;left:50%;
+  width:5vmin;height:5vmin;
+  background:#34e7e4;border-radius:50%;
+  transform:translate(-50%);
+  box-shadow:0 0 25px rgba(52,231,228,.7);
+}
+
+/* ---------- OUTER PLANETS (spaced out more) ---------- */
+.orbit3{
+  position:absolute;
+  top:50%;left:50%;
+  width:65vmin;height:65vmin;       /* wider gap from Uranus */
+  border:2px dashed rgba(255,255,255,.2);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  animation:orbit 15s linear infinite;
+}
+.jupiter{
+  position:absolute;top:0;left:50%;
+  width:6vmin;height:6vmin;
+  background:#c97f47;border-radius:50%;
+  transform:translate(-50%);
+  box-shadow:0 0 25px rgba(201,127,71,.6);
+}
+
+.orbit4{
+  position:absolute;
+  top:50%;left:50%;
+  width:80vmin;height:80vmin;       /* spaced farther out */
+  border:2px dashed rgba(255,255,255,.2);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  animation:orbit 20s linear infinite reverse;
+}
+.saturn{
+  position:absolute;top:0;left:50%;
+  width:6vmin;height:6vmin;
+  background:#e8d18b;border-radius:50%;
+  transform:translate(-50%);
+  box-shadow:0 0 25px rgba(235,210,120,.6);
+}
+
+.orbit5{
+  position:absolute;
+  top:50%;left:50%;
+  width:95vmin;height:95vmin;       /* widest orbit — clearly separated */
+  border:2px dashed rgba(255,255,255,.2);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  animation:orbit 26s linear infinite;
+}
+.neptune{
+  position:absolute;top:0;left:50%;
+  width:5vmin;height:5vmin;
+  background:#4a6aff;border-radius:50%;
+  transform:translate(-50%);
+  box-shadow:0 0 25px rgba(74,106,255,.6);
+}
